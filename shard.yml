@@ -1,0 +1,10 @@
+name: ara3818
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Audio Scene Diary — local diary of barriers and wins in audio description with a timeline (ARA 3818, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3818:
+    main: src/main.cr
